@@ -1,0 +1,10 @@
+pandas
+tabulate
+scikit-learn
+numpy
+fairlearn
+seaborn
+matplotlib
+scipy
+pingouin
+scikit-posthocs

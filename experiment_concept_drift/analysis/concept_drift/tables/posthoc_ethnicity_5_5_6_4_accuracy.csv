@@ -1,0 +1,4 @@
+index,group1,group2,meandiff,p-adj,lower,upper,reject,Comparison,TestRatio,Test
+0,EfficientNetV2S,InceptionV3,-0.0256,0.1002,-0.0552,0.004,False,0,6/4,Tukey
+1,EfficientNetV2S,Xception,-0.0316,0.0349,-0.0612,-0.002,True,1,6/4,Tukey
+2,InceptionV3,Xception,-0.006,0.871,-0.0356,0.0236,False,2,6/4,Tukey

@@ -1,0 +1,13 @@
+pandas
+tabulate
+tensorflow
+scikit-learn
+numpy
+fairlearn
+opencv-python
+seaborn
+matplotlib
+scipy
+pingouin
+scikit-posthocs
+tqdm

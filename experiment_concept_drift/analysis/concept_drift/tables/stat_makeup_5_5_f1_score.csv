@@ -1,0 +1,10 @@
+TestRatio,EfficientNetVIISNormality,InceptionVIIINormality,XceptionNormality,VarianceEquality,ANOVAResult,HOResult
+1/9,Shap.: p=0.065,Shap.: p=0.389,Shap.: p=0.117,Levene (mean):   p=0.000,Welch: 2.78E-04,H0 rejected
+2/8,Shap.: p=0.536,Shap.: p=0.816,Shap.: p=0.017,Levene (median): p=0.000,Krus.-Wall.: 1.16E-03,H0 rejected
+3/7,Shap.: p=0.575,Shap.: p=0.758,Shap.: p=0.250,Levene (mean):   p=0.000,Welch: 1.17E-04,H0 rejected
+4/6,Shap.: p=0.857,Shap.: p=0.584,Shap.: p=0.932,Levene (mean):   p=0.000,Welch: 1.46E-03,H0 rejected
+5/5,Shap.: p=0.496,Shap.: p=0.071,Shap.: p=0.008,Levene (median): p=0.000,Krus.-Wall.: 6.57E-04,H0 rejected
+6/4,Shap.: p=0.941,Shap.: p=0.061,Shap.: p=0.102,Levene (mean):   p=0.000,Welch: 3.73E-03,H0 rejected
+7/3,Shap.: p=0.464,Shap.: p=0.746,Shap.: p=0.673,Levene (mean):   p=0.000,Welch: 2.03E-03,H0 rejected
+8/2,Shap.: p=0.252,Shap.: p=0.404,Shap.: p=0.041,Levene (median): p=0.000,Krus.-Wall.: 1.98E-02,H0 rejected
+9/1,Shap.: p=0.014,Shap.: p=0.862,Shap.: p=0.000,Levene (median): p=0.000,Krus.-Wall.: 4.41E-02,H0 rejected
